@@ -42,6 +42,7 @@ A native iOS app for listening to **Sveriges Radio** (Swedish public radio): pod
 - Firebase Analytics with typed events (`podcast_episode_play`, `favorite_toggle`, `login`)
 - WidgetKit small widget ("Poddtips") showing a random podcast with its image and category, refreshed hourly
 - Reusable error banner, tab and list animations, GIF/Lottie splash screen and launch screen
+- Visible "Innehåll från Sveriges Radio" attribution in the app
 
 ## Tech stack
 
@@ -98,6 +99,19 @@ To run the tests, use the `New_SR_Player` scheme and press ⌘U, or run `xcodebu
 
 - The Firebase config file and other secrets are excluded through `.gitignore`.
 - `LaunchScreen.storyboard` and the splash animation are part of the app entry flow (`SplashPage` → `ContentView`).
+
+## Sveriges Radio API terms
+
+The app uses the [Sveriges Radio open API](https://www.sverigesradio.se/artikel/api-villkor) and is built to follow its terms:
+
+- Podcast audio is **streamed or linked only**. Nothing is downloaded or stored; favorites keep only episode metadata on the device.
+- Content is labelled as coming from Sveriges Radio.
+- The app contains no advertising and does not use the material for marketing.
+- **Live radio streaming was removed.** The terms require written approval from Sveriges Radio to use its linear channels, so the app only offers podcasts.
+- The home-screen widget shows the current P1 program (schedule information, not audio).
+- Use is intended for reception in Sweden, as the terms state.
+
+This is an unofficial project and the terms may change; check the link above for the current version.
 
 ## License
 
