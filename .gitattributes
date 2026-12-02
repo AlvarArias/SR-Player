@@ -1,0 +1,8 @@
+# Exclude AI-agent tooling and docs from GitHub language stats
+.agents/**   linguist-vendored
+.claude/**   linguist-vendored
+.githooks/** linguist-vendored
+docs/**      linguist-documentation
+
+# Make sure Swift is detected correctly
+*.swift linguist-language=Swift
